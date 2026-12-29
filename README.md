@@ -126,3 +126,5 @@ Evaluate the trained model:
 - Compare performance with Isolation Forest.
 - Develop a FastAPI inference endpoint.
 - Improve model reproducibility and automated testing.
+
+![alt text](image.png)
